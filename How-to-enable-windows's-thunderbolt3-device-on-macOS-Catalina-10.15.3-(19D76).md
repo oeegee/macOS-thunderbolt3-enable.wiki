@@ -1,4 +1,4 @@
-This solution is how to succeed in MacOS Catalina 10.15.3 (19D76). 
+This solution is how to succeed in macOS Catalina 10.15.3 (19D76). 
 
 > Dell TB16 Dock on Macbook Pro Thunderbolt does not work (macOS = 10.15.x)
 
